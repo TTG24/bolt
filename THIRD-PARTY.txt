@@ -74,7 +74,7 @@ The package as included:
   https://github.com/gorhill/uBlock/releases/tag/1.78.0
 
 It also contains filter lists and libraries by others, credited in its own dashboard (About) and in
-its files, which Bolt unpacks to %LOCALAPPDATA%\Bolt Browser\ublock.
+its files, which Bolt unpacks to %LOCALAPPDATA%\Bolt\Extensions.
 
 The Bolt project is not affiliated with or endorsed by uBlock Origin's authors.
 
