@@ -1,4 +1,4 @@
-# Bolt 2
+# Bolt
 
 A small, fast Windows browser with an engine of its own, written from scratch in Rust. It is not built on Chromium, Firefox or WebView2.
 
@@ -18,8 +18,8 @@ A small, fast Windows browser with an engine of its own, written from scratch in
 
 ## This is a new engine
 
-Version 2 is the first with Bolt's own engine. Most sites work, but some will look or behave differently than in Chrome. Please tell us about them under
-[Issues](https://github.com/TTG24/bolt-browser-2/issues).
+This is the first version of Bolt with its own engine. Most sites work, but some will look or behave differently than in Chrome. Please tell us about them under
+[Issues](https://github.com/TTG24/bolt/issues).
 
 What is missing compared with Chrome:
 
@@ -35,17 +35,17 @@ No independent security firm has checked Bolt. For banking and other important a
 
 ## Install
 
-Download **BoltSetup.exe** from the [latest release](https://github.com/TTG24/bolt-browser-2/releases/latest) and run it. It needs 64-bit Windows 11. (Windows 10 has not been tried.)
+Download **BoltSetup.exe** from the [latest release](https://github.com/TTG24/bolt/releases/latest) and run it. It needs 64-bit Windows 11. (Windows 10 has not been tried.)
 
 - It installs just for you, with no administrator prompt.
 - The installer is not code-signed, so Windows may warn that it is from an unknown publisher.
 - To make Bolt your default browser, pick it in Windows Settings > Apps > Default apps.
 - To remove it, use Windows Settings > Apps > Installed apps.
 
-## Coming from Bolt 1
+## Coming from the old Bolt
 
-[Bolt 1](https://github.com/TTG24/bolt-browser) is a separate program and stays as it is: both can be installed side by side. When Bolt 2 starts for the first time it copies the
-bookmarks, home page and search engine of Bolt 1. Sign-ins and extensions you added yourself do not come along.
+The [old Bolt](https://github.com/TTG24/bolt-browser) was built on Chromium's engine and is a separate program. When the new one starts for the first time it copies the old one's
+bookmarks, home page and search engine. Sign-ins and extensions you added yourself do not come along. After that you can remove the old one in Windows Settings.
 
 ## Updates
 
