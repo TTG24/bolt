@@ -32,7 +32,7 @@
 | Feature | In Bolt |
 |---|---|
 | **Its own engine** | Written from scratch in Rust, not a Chromium build. |
-| **Low memory** | About a sixth to a quarter of what Edge used on the pages we compared. |
+| **Low memory** | Less than a third of what Edge used and less than half of Chrome's, on the pages we compared. |
 | **Drawn by the graphics card** | Pages, video and WebGL. |
 | **Ad blocking** | [uBlock Origin](https://github.com/gorhill/uBlock) is built in and on from the start. |
 | **Extensions** | Install them from the Chrome Web Store or from Edge Add-ons. |
@@ -42,26 +42,28 @@
 
 ## Memory
 
-On the pages we compared, Bolt used about a sixth to a quarter of the memory Edge did.
+On the pages we compared, Bolt used less than a third of the memory Edge did, and less than half of what Chrome did.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="memory-dark.svg">
-    <img src="memory-light.svg" width="640" alt="Bar chart of memory use, Bolt against Edge. Wikipedia: 45 MB against 311 MB. GitHub: 73 MB against 327 MB. YouTube video: 203 MB against 797 MB. Spotify: 140 MB against 648 MB.">
+    <img src="memory-light.svg" width="640" alt="Bar chart of memory use in Bolt, Edge and Chrome. Wikipedia: 38, 283 and 241 MB. GitHub: 71, 342 and 285 MB. YouTube video: 231, 791 and 551 MB. Spotify: 162, 656 and 460 MB.">
   </picture>
 </p>
 
-<p align="center"><sub>One visit each, measured 14 seconds after opening. Shorter is better.</sub></p>
+<p align="center"><sub>Bolt 1.0.2, Edge 159 and Chrome 159 with new profiles and no added extensions, 14 seconds after opening the page. The middle one of three visits. Shorter is better.</sub></p>
 
 <details>
 <summary>The same numbers as a table</summary>
 
-| Page | Bolt | Edge |
-|---|---:|---:|
-| Wikipedia | 45 MB | 311 MB |
-| GitHub | 73 MB | 327 MB |
-| YouTube video | 203 MB | 797 MB |
-| Spotify | 140 MB | 648 MB |
+| Page | Bolt | Edge | Chrome |
+|---|---:|---:|---:|
+| Wikipedia | 38 MB | 283 MB | 241 MB |
+| GitHub | 71 MB | 342 MB | 285 MB |
+| YouTube video | 231 MB | 791 MB | 551 MB |
+| Spotify | 162 MB | 656 MB | 460 MB |
+
+Edge and Chrome ran without a window, Bolt with one. Chrome is Google's build for tests. Counted is the memory that only the browser has, over all its processes.
 
 </details>
 
@@ -86,7 +88,7 @@ The [old Bolt](https://github.com/TTG24/bolt-browser) was built on Chromium's en
 
 ## What is missing
 
-This is the first version of Bolt with its own engine. Most sites work, but some will look or behave differently than in Chrome. Please tell us about them under [Issues](https://github.com/TTG24/bolt/issues).
+This is the first version of Bolt with its own engine. Most sites work, but some will look or behave differently than in Chrome. Please [tell us about them on Bolt's website](https://bolt.sommnas.org/#feedback). You don't need an account.
 
 Compared with Chrome:
 
