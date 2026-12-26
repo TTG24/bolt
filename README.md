@@ -37,6 +37,7 @@
 | **Ad blocking** | [uBlock Origin](https://github.com/gorhill/uBlock) is built in and on from the start. |
 | **Extensions** | Install them from the Chrome Web Store or from Edge Add-ons. |
 | **Everyday tools** | Bookmarks, history, private windows, find in page, printing and zoom. |
+| **Themes** | Bolt's own look and Bloom, a pink sky with red flowers, each light and dark. |
 | **Home button** | Right-click it to choose what it opens. |
 | **Updates itself** | New versions are fetched in the background and checked before use. |
 
