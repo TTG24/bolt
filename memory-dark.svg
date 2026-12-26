@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 268" width="560" height="268" role="img" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="17">
+<title>Memory use, Bolt against Edge</title>
+<rect x="136" y="8" width="14" height="14" rx="3" fill="#3aa0ff"/><text x="157" y="21" fill="#f0f6fc" font-weight="600">Bolt</text>
+<rect x="214" y="8" width="14" height="14" rx="3" fill="#6e7681"/><text x="235" y="21" fill="#9198a1">Edge</text>
+<text x="124" y="69" text-anchor="end" fill="#f0f6fc">Wikipedia</text>
+<path d="M136 44H151.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#3aa0ff"/><text x="163.2" y="59" fill="#f0f6fc" font-weight="600">45 MB</text>
+<path d="M136 64H264.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#6e7681"/><text x="276.7" y="79" fill="#9198a1" font-weight="400">311 MB</text>
+<text x="124" y="125" text-anchor="end" fill="#f0f6fc">GitHub</text>
+<path d="M136 100H163.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#3aa0ff"/><text x="175.1" y="115" fill="#f0f6fc" font-weight="600">73 MB</text>
+<path d="M136 120H271.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#6e7681"/><text x="283.5" y="135" fill="#9198a1" font-weight="400">327 MB</text>
+<text x="124" y="181" text-anchor="end" fill="#f0f6fc">YouTube video</text>
+<path d="M136 156H218.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#3aa0ff"/><text x="230.6" y="171" fill="#f0f6fc" font-weight="600">203 MB</text>
+<path d="M136 176H472.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#6e7681"/><text x="484.0" y="191" fill="#9198a1" font-weight="400">797 MB</text>
+<text x="124" y="237" text-anchor="end" fill="#f0f6fc">Spotify</text>
+<path d="M136 212H191.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#3aa0ff"/><text x="203.7" y="227" fill="#f0f6fc" font-weight="600">140 MB</text>
+<path d="M136 232H408.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#6e7681"/><text x="420.4" y="247" fill="#9198a1" font-weight="400">648 MB</text>
+<path d="M136 36V258" stroke="#3d444d"/>
+</svg>
