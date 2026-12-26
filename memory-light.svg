@@ -1,18 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 268" width="560" height="268" role="img" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="17">
-<title>Memory use, Bolt against Edge</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 352" width="560" height="352" role="img" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="17">
+<title>Memory use, Bolt against Edge and Chrome</title>
 <rect x="136" y="8" width="14" height="14" rx="3" fill="#2f7deb"/><text x="157" y="21" fill="#1f2328" font-weight="600">Bolt</text>
-<rect x="214" y="8" width="14" height="14" rx="3" fill="#8b949e"/><text x="235" y="21" fill="#59636e">Edge</text>
-<text x="124" y="69" text-anchor="end" fill="#1f2328">Wikipedia</text>
-<path d="M136 44H151.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#2f7deb"/><text x="163.2" y="59" fill="#1f2328" font-weight="600">45 MB</text>
-<path d="M136 64H264.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#8b949e"/><text x="276.7" y="79" fill="#59636e" font-weight="400">311 MB</text>
-<text x="124" y="125" text-anchor="end" fill="#1f2328">GitHub</text>
-<path d="M136 100H163.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#2f7deb"/><text x="175.1" y="115" fill="#1f2328" font-weight="600">73 MB</text>
-<path d="M136 120H271.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#8b949e"/><text x="283.5" y="135" fill="#59636e" font-weight="400">327 MB</text>
-<text x="124" y="181" text-anchor="end" fill="#1f2328">YouTube video</text>
-<path d="M136 156H218.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#2f7deb"/><text x="230.6" y="171" fill="#1f2328" font-weight="600">203 MB</text>
-<path d="M136 176H472.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#8b949e"/><text x="484.0" y="191" fill="#59636e" font-weight="400">797 MB</text>
-<text x="124" y="237" text-anchor="end" fill="#1f2328">Spotify</text>
-<path d="M136 212H191.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#2f7deb"/><text x="203.7" y="227" fill="#1f2328" font-weight="600">140 MB</text>
-<path d="M136 232H408.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#8b949e"/><text x="420.4" y="247" fill="#59636e" font-weight="400">648 MB</text>
-<path d="M136 36V258" stroke="#d1d9e0"/>
+<rect x="214" y="8" width="14" height="14" rx="3" fill="#a3abb5"/><text x="235" y="21" fill="#59636e">Edge</text>
+<rect x="294" y="8" width="14" height="14" rx="3" fill="#656d76"/><text x="315" y="21" fill="#59636e">Chrome</text>
+<text x="124" y="79" text-anchor="end" fill="#1f2328">Wikipedia</text>
+<path d="M136 44H148.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#2f7deb"/><text x="160.1" y="59" fill="#1f2328" font-weight="600">38 MB</text>
+<path d="M136 64H252.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#a3abb5"/><text x="264.2" y="79" fill="#59636e" font-weight="400">283 MB</text>
+<path d="M136 84H234.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#656d76"/><text x="246.4" y="99" fill="#59636e" font-weight="400">241 MB</text>
+<text x="124" y="157" text-anchor="end" fill="#1f2328">GitHub</text>
+<path d="M136 122H162.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#2f7deb"/><text x="174.2" y="137" fill="#1f2328" font-weight="600">71 MB</text>
+<path d="M136 142H277.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#a3abb5"/><text x="289.3" y="157" fill="#59636e" font-weight="400">342 MB</text>
+<path d="M136 162H253.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#656d76"/><text x="265.1" y="177" fill="#59636e" font-weight="400">285 MB</text>
+<text x="124" y="235" text-anchor="end" fill="#1f2328">YouTube video</text>
+<path d="M136 200H230.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#2f7deb"/><text x="242.1" y="215" fill="#1f2328" font-weight="600">231 MB</text>
+<path d="M136 220H468.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#a3abb5"/><text x="480.0" y="235" fill="#59636e" font-weight="400">791 MB</text>
+<path d="M136 240H366.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#656d76"/><text x="378.1" y="255" fill="#59636e" font-weight="400">551 MB</text>
+<text x="124" y="313" text-anchor="end" fill="#1f2328">Spotify</text>
+<path d="M136 278H200.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#2f7deb"/><text x="212.8" y="293" fill="#1f2328" font-weight="600">162 MB</text>
+<path d="M136 298H410.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#a3abb5"/><text x="422.7" y="313" fill="#59636e" font-weight="400">656 MB</text>
+<path d="M136 318H327.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H136z" fill="#656d76"/><text x="339.4" y="333" fill="#59636e" font-weight="400">460 MB</text>
+<path d="M136 36V342" stroke="#d1d9e0"/>
 </svg>
