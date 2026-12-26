@@ -102,16 +102,17 @@ Compared with Chrome:
 > [!IMPORTANT]
 > No independent security firm has checked Bolt. For banking and other important accounts, a browser with a longer record is the safer choice for now.
 
-Each page runs in a locked-down process of its own. What was looked at before this release:
+Each page runs in a locked-down process of its own. What was looked at so far:
 
 | Part | State |
 |---|---|
 | Network, separation of pages, media, installer, updates | Reviewed, and the serious findings fixed |
 | Script engine, WebAssembly, and the part that makes machine code | Reviewed for 1.0.1, and the serious findings fixed. Smaller parts of the script engine were not looked at |
+| VPN and proxy extensions, drawings on the graphics card | New in 1.0.2 and tested, but not reviewed separately |
 
 ## Updates
 
-Bolt looks for a new version shortly after it starts and every six hours. It downloads it in the background, checks that it was signed by the maker of Bolt, and uses it the next time it starts. You can also look from the menu, and turn this off under **Settings > Fetch new versions of Bolt**.
+Bolt looks for a new version shortly after it starts and every six hours. It downloads it in the background, checks that it was signed by the maker of Bolt, and uses it the next time it starts. You can also look from the menu, and turn this off with **Update automatically** at the top of the settings.
 
 ## Ad blocking
 
