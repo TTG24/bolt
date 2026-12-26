@@ -1,62 +1,124 @@
-# Bolt
+<p align="center">
+  <img src="banner.png" width="100%" alt="Bolt. A small, fast browser for Windows. The logo is a white lightning bolt in a ring going from blue to violet.">
+</p>
 
-A small, fast Windows browser with an engine of its own, written from scratch in Rust. It is not built on Chromium, Firefox or WebView2.
+<p align="center">
+  <b>A small, fast Windows browser with an engine of its own, written from scratch in Rust.</b><br>
+  It is not built on Chromium, Firefox or WebView2.
+</p>
 
-- **Low memory.** On the pages we compared, Bolt used about a sixth to a quarter of the memory Edge did (one visit each, 14 seconds after opening).
+<p align="center">
+  <a href="https://github.com/TTG24/bolt/releases/latest"><img src="download.png" width="270" alt="Download Bolt for Windows"></a>
+</p>
 
-  | Page | Bolt | Edge |
-  |---|---|---|
-  | Wikipedia | 45 MB | 311 MB |
-  | GitHub | 73 MB | 327 MB |
-  | YouTube video | 203 MB | 797 MB |
-  | Spotify | 140 MB | 648 MB |
+<p align="center">
+  <a href="https://github.com/TTG24/bolt/releases/latest"><img src="https://img.shields.io/github/v/release/TTG24/bolt?label=latest&color=3a7bf0" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/Windows_11-64--bit-7042ec" alt="For 64-bit Windows 11">
+</p>
 
-- Pages, video and WebGL are drawn by the graphics card.
-- [uBlock Origin](https://github.com/gorhill/uBlock) is built in and on from the start, and a script against the ads in Twitch's videos too.
-- Extensions from the Chrome Web Store.
-- Bookmarks, history, private windows, find in page, printing, zoom, and a Home button (right-click it to choose what it opens).
+<p align="center">
+  <a href="#features">Features</a> ·
+  <a href="#memory">Memory</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#what-is-missing">What is missing</a> ·
+  <a href="#security">Security</a>
+</p>
 
-## This is a new engine
+> [!NOTE]
+> This is a new engine. Please read [what is missing](#what-is-missing) and the [security notes](#security) before you rely on it.
 
-This is the first version of Bolt with its own engine. Most sites work, but some will look or behave differently than in Chrome. Please tell us about them under
-[Issues](https://github.com/TTG24/bolt/issues).
+## Features
 
-What is missing compared with Chrome:
+| Feature | In Bolt |
+|---|---|
+| **Its own engine** | Written from scratch in Rust, not a Chromium build. |
+| **Low memory** | About a sixth to a quarter of what Edge used on the pages we compared. |
+| **Drawn by the graphics card** | Pages, video and WebGL. |
+| **Ad blocking** | [uBlock Origin](https://github.com/gorhill/uBlock) is built in and on from the start. |
+| **Extensions** | Install them from the Chrome Web Store or from Edge Add-ons. |
+| **Everyday tools** | Bookmarks, history, private windows, find in page, printing and zoom. |
+| **Home button** | Right-click it to choose what it opens. |
+| **Updates itself** | New versions are fetched in the background and checked before use. |
 
-- Video calls (WebRTC), service workers (web apps that work offline, notifications from sites that are closed).
-- Streaming services that only support Google's Widevine. Protected video through Windows' own PlayReady works.
-- Some sites turn unknown browsers away or ask for a proof that you are human.
-- Very heavy web apps run slower than in Chrome.
-- No sync with an account, and passwords are not saved.
+## Memory
 
-**Security:** each page runs in a locked-down process of its own. Before this release the network, the separation of pages, media, the installer and the updates were
-reviewed and the serious findings fixed. The script engine was only reviewed in part: WebAssembly and the part that makes machine code were tested, but not reviewed.
-No independent security firm has checked Bolt. For banking and other important accounts, a browser with a longer record is the safer choice for now.
+On the pages we compared, Bolt used about a sixth to a quarter of the memory Edge did.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="memory-dark.svg">
+    <img src="memory-light.svg" width="640" alt="Bar chart of memory use, Bolt against Edge. Wikipedia: 45 MB against 311 MB. GitHub: 73 MB against 327 MB. YouTube video: 203 MB against 797 MB. Spotify: 140 MB against 648 MB.">
+  </picture>
+</p>
+
+<p align="center"><sub>One visit each, measured 14 seconds after opening. Shorter is better.</sub></p>
+
+<details>
+<summary>The same numbers as a table</summary>
+
+| Page | Bolt | Edge |
+|---|---:|---:|
+| Wikipedia | 45 MB | 311 MB |
+| GitHub | 73 MB | 327 MB |
+| YouTube video | 203 MB | 797 MB |
+| Spotify | 140 MB | 648 MB |
+
+</details>
 
 ## Install
 
-Download **BoltSetup.exe** from the [latest release](https://github.com/TTG24/bolt/releases/latest) and run it. It needs 64-bit Windows 11. (Windows 10 has not been tried.)
+1. Download **BoltSetup.exe** from the [latest release](https://github.com/TTG24/bolt/releases/latest).
+2. Run it. It installs just for you, with no administrator prompt.
+3. To make Bolt your default browser, pick it in **Windows Settings > Apps > Default apps**.
 
-- It installs just for you, with no administrator prompt.
-- The installer is not code-signed, so Windows may warn that it is from an unknown publisher.
-- To make Bolt your default browser, pick it in Windows Settings > Apps > Default apps.
-- To remove it, use Windows Settings > Apps > Installed apps.
+> [!NOTE]
+> The installer is not code-signed, so Windows may warn that it is from an unknown publisher.
+> Bolt needs 64-bit Windows 11. Windows 10 has not been tried.
 
-## Coming from the old Bolt
+To remove Bolt, use **Windows Settings > Apps > Installed apps**.
 
-The [old Bolt](https://github.com/TTG24/bolt-browser) was built on Chromium's engine and is a separate program. When the new one starts for the first time it copies the old one's
-bookmarks, home page and search engine. Sign-ins and extensions you added yourself do not come along. After that you can remove the old one in Windows Settings.
+<details>
+<summary>Coming from the old Bolt?</summary>
+
+The [old Bolt](https://github.com/TTG24/bolt-browser) was built on Chromium's engine and is a separate program. When the new one starts for the first time, it copies the old one's bookmarks, home page and search engine. Sign-ins and extensions you added yourself do not come along. After that you can remove the old one in Windows Settings.
+
+</details>
+
+## What is missing
+
+This is the first version of Bolt with its own engine. Most sites work, but some will look or behave differently than in Chrome. Please tell us about them under [Issues](https://github.com/TTG24/bolt/issues).
+
+Compared with Chrome:
+
+- **Video calls** (WebRTC) do not work.
+- **Service workers** are missing: web apps that work offline, and notifications from sites that are closed.
+- **Widevine** is missing, so streaming services that only support it do not play. Protected video through Windows' own PlayReady works.
+- **Some sites** turn unknown browsers away or ask for a proof that you are human.
+- **Very heavy web apps** run slower than in Chrome.
+- **No sync** with an account, and passwords are not saved.
+
+## Security
+
+> [!IMPORTANT]
+> No independent security firm has checked Bolt. For banking and other important accounts, a browser with a longer record is the safer choice for now.
+
+Each page runs in a locked-down process of its own. What was looked at before this release:
+
+| Part | State |
+|---|---|
+| Network, separation of pages, media, installer, updates | Reviewed, and the serious findings fixed |
+| Script engine, WebAssembly, and the part that makes machine code | Reviewed for 1.0.1, and the serious findings fixed. Smaller parts of the script engine were not looked at |
 
 ## Updates
 
-Bolt looks for a new version shortly after it starts and every six hours. It downloads it in the background, checks that it was signed by the maker of Bolt, and uses it
-the next time it starts. You can also look from the menu, and turn this off under **Settings > Fetch new versions of Bolt**.
+Bolt looks for a new version shortly after it starts and every six hours. It downloads it in the background, checks that it was signed by the maker of Bolt, and uses it the next time it starts. You can also look from the menu, and turn this off under **Settings > Fetch new versions of Bolt**.
 
 ## Ad blocking
 
-This is the real uBlock Origin, unmodified. Click its button to see what was blocked or to turn it off for a site. It needs a few seconds after Bolt starts, so the very first
-page can still show ads. On Twitch, the script from [TwitchAdSolutions](https://github.com/ryanbr/TwitchAdSolutions) can make a stream drop in quality or pause during some ad
-breaks, and can stop working when Twitch changes its site. Both can be turned off or removed under **Extensions**. Private windows do not run extensions.
+This is the real uBlock Origin, unmodified. Click its button to see what was blocked or to turn it off for a site. You can turn it off altogether or remove it under **Extensions**.
 
-Bolt is not open source. uBlock Origin is a separate program under the GPL v3. Its licence, a link to its source, and the licences of the other parts are in
-[THIRD-PARTY.txt](THIRD-PARTY.txt).
+It needs a few seconds after Bolt starts, so the very first page can still show ads. Private windows do not run extensions.
+
+## Licences
+
+Bolt is not open source. uBlock Origin is a separate program under the GPL v3. Its licence, a link to its source, and the licences of the other parts are in [THIRD-PARTY.txt](THIRD-PARTY.txt).
