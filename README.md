@@ -37,6 +37,7 @@
 | **Ad blocking** | [uBlock Origin](https://github.com/gorhill/uBlock) is built in and on from the start. |
 | **Extensions** | Install them from the Chrome Web Store or from Edge Add-ons. |
 | **Everyday tools** | Bookmarks, history, private windows, find in page, printing and zoom. |
+| **Notifications** | Sites have to ask first, and one switch in the settings turns that off for all. |
 | **Themes** | Bolt's own look and Bloom, a pink sky with red flowers, each light and dark. |
 | **Home button** | Right-click it to choose what it opens. |
 | **Updates itself** | New versions are fetched in the background and checked before use. |
@@ -94,7 +95,7 @@ This is the first version of Bolt with its own engine. Most sites work, but some
 Compared with Chrome:
 
 - **Video calls** (WebRTC) do not work.
-- **Service workers** are missing: web apps that work offline, and notifications from sites that are closed.
+- **Push messages** are missing: sites can show notifications while Bolt is open, but not wake it when it is closed.
 - **Widevine** is missing, so streaming services that only support it do not play. Protected video through Windows' own PlayReady works.
 - **Some sites** turn unknown browsers away or ask for a proof that you are human.
 - **Very heavy web apps** run slower than in Chrome.
@@ -111,6 +112,7 @@ Each page runs in a locked-down process of its own. What was looked at so far:
 |---|---|
 | Network, separation of pages, media, installer, updates | Reviewed, and the serious findings fixed |
 | Script engine, WebAssembly, and the part that makes machine code | Reviewed for 1.0.1, and the serious findings fixed. Smaller parts of the script engine were not looked at |
+| Service workers and notifications | New in 1.0.18. Reviewed twice, and the serious findings fixed |
 | VPN and proxy extensions, drawings on the graphics card | New in 1.0.2 and tested, but not reviewed separately |
 
 ## Updates
