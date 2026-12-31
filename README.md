@@ -36,7 +36,7 @@
 | **Drawn by the graphics card** | Pages, video and WebGL. |
 | **Ad blocking** | [uBlock Origin](https://github.com/gorhill/uBlock) is built in and on from the start. |
 | **Extensions** | Install them from the Chrome Web Store or from Edge Add-ons. |
-| **Compatibility mode** | If a site does not work, press the two arrows beside the star: it is shown with Edge's engine in the same tab, with the same sign-ins, extensions and settings. For that site or for that tab only. |
+| **Compatibility mode** | If a site does not work, press the two arrows beside the star: it is shown with Edge's engine in the same tab, with the same sign-ins, extensions and settings. For that site, for that tab only, or for all sites. |
 | **Everyday tools** | Bookmarks, history, private windows, find in page, printing and zoom. |
 | **Notifications** | Sites have to ask first, and one switch in the settings turns that off for all. |
 | **Themes** | Bolt's own look and Bloom, a pink sky with red flowers, each light and dark. |
