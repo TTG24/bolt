@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>A small, fast Windows browser with an engine of its own, written from scratch in Rust.</b><br>
-  It is not built on Chromium, Firefox or WebView2.
+  It is not built on Chromium or Firefox. For the odd site that needs it, a button borrows the engine of Edge.
 </p>
 
 <p align="center">
@@ -36,6 +36,7 @@
 | **Drawn by the graphics card** | Pages, video and WebGL. |
 | **Ad blocking** | [uBlock Origin](https://github.com/gorhill/uBlock) is built in and on from the start. |
 | **Extensions** | Install them from the Chrome Web Store or from Edge Add-ons. |
+| **Compatibility mode** | If a site does not work, press the two arrows beside the star: it is shown with Edge's engine in the same tab, with the same sign-ins, extensions and settings. For that site or for that tab only. |
 | **Everyday tools** | Bookmarks, history, private windows, find in page, printing and zoom. |
 | **Notifications** | Sites have to ask first, and one switch in the settings turns that off for all. |
 | **Themes** | Bolt's own look and Bloom, a pink sky with red flowers, each light and dark. |
@@ -94,9 +95,10 @@ This is the first version of Bolt with its own engine. Most sites work, but some
 
 Compared with Chrome:
 
-- **Video calls** (WebRTC) do not work.
+- **Video calls** (WebRTC) do not work in Bolt's own engine. Compatibility mode has them, but we have not tried any yet.
 - **Push messages** are missing: sites can show notifications while Bolt is open, but not wake it when it is closed.
 - **Widevine** is missing, so streaming services that only support it do not play. Protected video through Windows' own PlayReady works.
+- **Compatibility mode** is not there in private windows, and databases that sites keep in it are separate. A tab in it needs more memory than a normal one.
 - **Some sites** turn unknown browsers away or ask for a proof that you are human.
 - **Very heavy web apps** run slower than in Chrome.
 - **No sync** with an account, and passwords are not saved.
@@ -113,6 +115,7 @@ Each page runs in a locked-down process of its own. What was looked at so far:
 | Network, separation of pages, media, installer, updates | Reviewed, and the serious findings fixed |
 | Script engine, WebAssembly, and the part that makes machine code | Reviewed for 1.0.1, and the serious findings fixed. Smaller parts of the script engine were not looked at |
 | Service workers and notifications | New in 1.0.18. Reviewed twice, and the serious findings fixed |
+| Compatibility mode | New in 1.0.25 and tested, but not reviewed separately. Its engine is WebView2, a part of Windows that Microsoft updates, and Microsoft's SmartScreen checks the addresses opened in it |
 | VPN and proxy extensions, drawings on the graphics card | New in 1.0.2 and tested, but not reviewed separately |
 
 ## Updates
