@@ -44,7 +44,7 @@
   </picture>
 </p>
 
-<p align="center"><sub>Bolt 2.0.1, Edge 159 and Chrome 159 with new profiles and no added extensions. Bolt blocks ads here, the others do not. Median of several runs. Measured 40 seconds after opening, on 1 January 2027.</sub></p>
+<p align="center"><sub>Bolt 2.0.1, Edge 159 and Chrome 159 with new profiles and no added extensions. Bolt blocks ads here, the others do not. Median of several runs. <a href="https://bolt.sommnas.org/#memory">How we measured, with every run</a></sub></p>
 
 ## Coming from Bolt 1?
 
